@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+# respaldos de la configuración de un mando concreto
+respaldo*.json
+cyclone2-*.json
+auto-*.json

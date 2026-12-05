@@ -1,0 +1,2 @@
+# GameSir Cyclone 2: acceso del usuario sentado a la interfaz HID de configuración
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="3537", TAG+="uaccess"
