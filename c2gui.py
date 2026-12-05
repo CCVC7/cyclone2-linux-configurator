@@ -25,6 +25,7 @@ from PySide6.QtWidgets import (
 
 APP = "Configurador Cyclone 2"
 VERSION = "v2.0"
+REPO_URL = "https://github.com/CCVC7/cyclone2-linux-configurator"
 DATA_DIR = os.path.expanduser("~/.local/share/cyclone2-config/respaldos")
 MOTOR_LEVELS = [(0, "No"), (25, "25"), (50, "50"), (75, "75"), (100, "100")]
 
@@ -655,7 +656,9 @@ class Main(QMainWindow):
         self.btn_apply.setObjectName("primary")
         self.btn_apply.clicked.connect(self.apply)
         h.addWidget(self.btn_discard); h.addWidget(self.btn_apply)
-        ver = QLabel(VERSION); ver.setObjectName("muted")
+        ver = QLabel(f"<a href='{REPO_URL}' style='color:#9B9BAA; text-decoration:none'>{VERSION} · GitHub</a>")
+        ver.setOpenExternalLinks(True)
+        ver.setToolTip(REPO_URL)
         h.addSpacing(10); h.addWidget(ver)
         return h
 
